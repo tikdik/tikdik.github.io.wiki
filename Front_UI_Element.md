@@ -2,4 +2,4 @@
 [nprogress](https://github.com/rstacruz/nprogress/)一款模拟youtube顶端页面或者后台加载的进度条
 
 ##chart
-[chart.js](https://github.com/chartjs/Chart.js)Simple HTML5 Charts using the <canvas> tag
+[chart.js](https://github.com/chartjs/Chart.js) Simple HTML5 Charts using the <canvas> tag
