@@ -1,1 +1,1 @@
-Welcome to the tikdik.github.io wiki!
+欢迎来到宁静湾！
