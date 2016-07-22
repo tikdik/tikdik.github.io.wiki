@@ -1,0 +1,1 @@
+[pjax](https://github.com/defunkt/jquery-pjax) pushState+ajax,异步局部页面加载
