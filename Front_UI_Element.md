@@ -3,3 +3,6 @@
 
 ##chart
 [chart.js](https://github.com/chartjs/Chart.js) Simple HTML5 Charts using the <canvas> tag
+
+##选择
+[select](https://github.com/select2/select2) 支持收索
