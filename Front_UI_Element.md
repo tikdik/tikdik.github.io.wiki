@@ -8,7 +8,7 @@
 [select](https://github.com/select2/select2) 支持收索
 
 ##table
-[table](https://github.com/wenzhixin/bootstrap-table/) 支持异步，分页，可编辑
+[table](https://github.com/wenzhixin/bootstrap-table/) 支持异步，分页，可编辑,还有排序，工具条等[扩展](http://bootstrap-table.wenzhixin.net.cn/extensions/)
 
 ##可编辑元素
 [editable](https://github.com/vitalets/x-editable) 点击后可以编辑，可以向服务器发起请求
