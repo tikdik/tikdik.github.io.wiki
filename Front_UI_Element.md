@@ -9,3 +9,6 @@
 
 ##table
 [table](https://github.com/wenzhixin/bootstrap-table/) 支持异步，分页，可编辑
+
+##可编辑元素
+[editable](https://github.com/vitalets/x-editable) 点击后可以编辑，可以向服务器发起请求
