@@ -7,6 +7,7 @@
 * [[jquery模块|jquery_module]]
 * [[界面元素|Front_UI_Element]]
 * [[异步加载|ajax]]
+* [[图标处理|html_icon]]
 
 **后端**
 
