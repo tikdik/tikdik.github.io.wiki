@@ -6,3 +6,6 @@
 
 ##select
 [select](https://github.com/select2/select2) 支持收索
+
+##table
+[table](https://github.com/wenzhixin/bootstrap-table/) 支持异步，分页，可编辑
