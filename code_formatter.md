@@ -5,3 +5,5 @@
  - 花括号是否换行
 
 ##eclipse
+ - 格式化在project explore->properties->java->code style->formatter
+ - 去空格在project explore->properties->java->editor->save action
