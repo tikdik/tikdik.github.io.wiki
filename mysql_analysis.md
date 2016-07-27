@@ -1,4 +1,7 @@
-###去重后处理
+###去重处理
+ - 简单的获取不重复的数据
+ - 获取不重复数据，并且每条数据的条数
+
 ```
 Select im1,Count(*) From device Group By im1 Having Count(*) > 1;#从device表中去重im1字段
 ```
