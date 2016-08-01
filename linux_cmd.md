@@ -2,4 +2,4 @@
 ###磁盘大小及占用
 df -lh
 ###查看当前目录及其指定深度目录的大小
-du -h –-max-depth=0
+du -h --max-depth=0
