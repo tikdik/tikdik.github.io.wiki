@@ -16,5 +16,8 @@
 * [[mysql|mysql]]
  * [[mysql analysis| mysql_analysis]]
 
+**linux**
+*[[常用命令|linux_cmd]]
+
 **工具**
 * [[代码格式化|code_formatter]]
