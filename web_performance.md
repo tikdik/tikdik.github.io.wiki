@@ -2,6 +2,7 @@
 ```
 ab -n 100 -c 10 http://test.com/  #get －n表示请求数，－c表示并发数
 ab -n 100 -c 10 -p ab.data -T 'application/json' http://test.com/  #post json
+ab -n 100 -H “Cookie: Key1=Value1; Key2=Value2” http://test.com/  #需要登陆，记录下session
 
 #结果如下
 Concurrency Level:      10
