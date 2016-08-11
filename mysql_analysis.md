@@ -1,14 +1,3 @@
-###flow chart
-``` flow
-st=>start:Start
-e=>end
-op=>operation:Add
-cond=>condition:yes or no?
-
-st->op->cond
-cond(yes)->e
-cond(yes)->op
-```
 ###获取表的总数
 ```
 select count(*) from device;
