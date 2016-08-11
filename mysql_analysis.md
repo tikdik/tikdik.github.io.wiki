@@ -15,3 +15,17 @@ Select im1,Count(*) From device Group By im1 Having Count(*) > 1;#从device表�
 ```
 Select im1,Count(*) as sum From device Group By im1 Having Count(*) > 1 order by sum desc;#从device表中去重im1字段，并按照总数降序
 ```
+###导出导入数据库
+ - 导出所有表结构和数据
+ - 导出所有表结构
+ - 导出指定表结构和数据
+ - 导出指定表结构
+ - 导入数据库
+```
+mysqldump -u用戶名 -p密码 -d 数据库名 表名 脚本名;
+mysqldump -uroot -pdbpasswd dbname >db.sql; #导出所有表结构和数据
+mysqldump -uroot -pdbpasswd -d dbname > db.sql; #导出所有表结构
+mysqldump -uroot -pdbpasswd -d dbname test>db.sql; #导出test表结构
+mysqldump -uroot -pdbpasswd dbname test>db.sql; #导出test表结构和数据
+mysql -uroot -pdbpasswd dbname < op.sql  #导入
+```
