@@ -1,0 +1,1 @@
+memcached[参考](http://my.oschina.net/u/142836/blog/171196)
