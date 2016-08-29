@@ -19,6 +19,9 @@
 * [[mysql|mysql]]
  * [[mysql analysis| mysql_analysis]]
 
+**测试**
+* [[测试|test]]
+
 **linux**
 * [[常用命令|linux_cmd]]
 
