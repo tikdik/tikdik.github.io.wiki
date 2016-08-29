@@ -10,3 +10,4 @@
  - 在上面有一定经验后考虑持续集成
 
 ###持续集成
+[用jenkins持续集成](http://www.liaoxuefeng.com/article/001463233913442cdb2d1bd1b1b42e3b0b29eb1ba736c5e000)
