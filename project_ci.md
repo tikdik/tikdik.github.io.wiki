@@ -1,3 +1,5 @@
+[概念](http://www.ruanyifeng.com/blog/2015/09/continuous-integration.html)
+
 ##持续集成实施
 ###每日集成
  - 先从每日编译开始，
