@@ -1,0 +1,1 @@
+ - [为什么要在服务层设计读写分离](http://techshow.ctrip.com/archives/784.html)及为啥数据库读写分离
