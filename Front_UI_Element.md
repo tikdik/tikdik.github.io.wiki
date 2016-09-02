@@ -15,3 +15,6 @@
 
 ##dialog
 [dialog](http://getbootstrap.com/javascript/#modals)
+
+##switch
+[switch](https://github.com/nostalgiaz/bootstrap-switch)
