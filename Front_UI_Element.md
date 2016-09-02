@@ -10,10 +10,10 @@
 ##table
 [table](https://github.com/wenzhixin/bootstrap-table/) 支持异步，分页，可编辑,还有排序，工具条等[扩展](http://bootstrap-table.wenzhixin.net.cn/extensions/)
 
+[详情：点击行，去掉加号](https://jsfiddle.net/dabros/6ony6cs2/1/)
+
 ##可编辑元素
 [editable](https://github.com/vitalets/x-editable) 点击后可以编辑，可以向服务器发起请求
-
-[详情：点击行，去掉加号](https://jsfiddle.net/dabros/6ony6cs2/1/)
 
 ##dialog
 [dialog](http://getbootstrap.com/javascript/#modals)
