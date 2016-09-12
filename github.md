@@ -13,4 +13,6 @@ Host github.com
 验证
 #:ssh -T git@github.com
 Hi ziwa-weizheng/test! You've successfully authenticated, but GitHub does not provide shell access
+#:ssh -T -ai ~/.ssh/id_rsa git@github.com
+Hi ziwa-weizheng/test! You've successfully authenticated, but GitHub does not provide shell access.
 ```
