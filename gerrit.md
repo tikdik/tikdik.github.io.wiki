@@ -1,4 +1,4 @@
-[gerrit安装](http://blogs.fcoos.net/how-to-install-gerrit-on-an-ubuntu-14-04-server/)
+##[gerrit安装](http://blogs.fcoos.net/how-to-install-gerrit-on-an-ubuntu-14-04-server/)
 ###下载[gerrit](http://gerrit-releases.storage.googleapis.com/index.html)
 wget https://gerrit-releases.storage.googleapis.com/gerrit-2.12.4.war
 ###初始化
@@ -11,3 +11,5 @@ git config -f ~/gerrit/etc/gerrit.config gerrit.canonicalWebUrl http://localhost
 ###注意
  - logs目录下可以查看启动错误日志
  - 0.0.0.0:8080不能被占用
+
+##[github](https://www.packtpub.com/books/content/using-gerrit-github)集成
