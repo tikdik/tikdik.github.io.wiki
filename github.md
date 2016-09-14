@@ -47,4 +47,5 @@ git branch -a
 //切换本地分支merge
 git checkout master
 git merge upstream/master
+git push origin master
 ```
