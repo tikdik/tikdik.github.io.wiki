@@ -1,4 +1,12 @@
 [参考](https://marklodato.github.io/visual-git-guide/index-zh-cn.html)
+##添加remote仓库
+```
+git remote add origin git@github.com:tikdik/jekyll_demo.git
+//查看remote仓库
+git remote -v
+//删除remote仓库
+git remote rm orign
+```
 ##创建分支
 ```
 git checkout -b master origin/master
