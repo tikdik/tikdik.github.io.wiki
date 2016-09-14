@@ -1,3 +1,4 @@
+[参考](https://marklodato.github.io/visual-git-guide/index-zh-cn.html)
 ##代码合并
 一种是merge合并方式，一种是patch方式
 ```
