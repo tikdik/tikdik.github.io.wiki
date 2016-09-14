@@ -1,4 +1,8 @@
 [参考](https://marklodato.github.io/visual-git-guide/index-zh-cn.html)
+##创建分支
+```
+git checkout -b master origin/master
+```
 ##代码合并
 一种是merge合并方式，一种是patch方式
 ```
