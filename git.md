@@ -1,3 +1,15 @@
+##代码合并
+一种是merge合并方式，一种是patch方式
+```
+//merge方式，通过三方合并之类的技术，保留原始commit记录，生成一个合并记录。
+git merge develop
+//patch方式
+//将其他的commit通过patch方式应用过来，会生成新的commit
+git cherry-pick commit-id
+//将develop分支功能patch到master分支,相当于自动化从公有祖先后cherry-pick每个commit，中途可能需要解决很多冲突。
+git checkout develop
+git rebase master
+```
 ##tag
 ###列出现有tag
 git tag
