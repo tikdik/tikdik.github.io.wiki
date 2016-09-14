@@ -16,3 +16,35 @@ Hi ziwa-weizheng/test! You've successfully authenticated, but GitHub does not pr
 #:ssh -T -ai ~/.ssh/id_rsa git@github.com
 Hi ziwa-weizheng/test! You've successfully authenticated, but GitHub does not provide shell access.
 ```
+##同步fork仓库
+方法1:github fork的仓库会提示与主仓库的commite版本差，点击Pull Request进行合并请求
+
+方法2：采用命令如下
+```
+//下载fork的仓库
+git clone git@github.com:ziwa-weizheng/ziwa-service.git
+git branch -a
+* master
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/develop
+  remotes/origin/master
+  remotes/origin/pre-release
+//添加源仓库
+git remote add upstream git@github.com:ziwa-team/ziwa-service.git
+//查看远程仓库
+git remote -v
+//获取源仓库分支代码
+git fetch upstream
+git branch -a
+* master
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/develop
+  remotes/origin/master
+  remotes/origin/pre-release
+  remotes/upstream/develop
+  remotes/upstream/master
+  remotes/upstream/pre-release
+//切换本地分支merge
+git checkout master
+git merge upstream/master
+```
