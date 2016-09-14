@@ -55,3 +55,25 @@ git reset --hard <old-commit-id>
 //强制服务器和本地同步
 git push -f <remote-name> <branch-name>
 ```
+
+##不同github账号，多ssh key
+[Multiple SSH Keys settings for different github account](https://gist.github.com/jexchan/2351996)
+```
+$ ssh-keygen -t rsa -C "your_email@youremail.com"
+$ ssh-add ~/.ssh/id_rsar
+$ ssh-add ~/.ssh/id_rsa_tikdik
+$ vim ~/.ssh/config
+Host github.com
+	User ziwa-weizheng
+	Port 443
+	PreferredAuthentications publickey 
+	Hostname ssh.github.com
+	IdentityFile ~/.ssh/id_rsa
+Host github.com
+	User ziwa-tikdik
+	Port 443
+	PreferredAuthentications publickey 
+	Hostname ssh.github.com
+	IdentityFile ~/.ssh/id_rsa_tikdik
+
+```
