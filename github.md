@@ -49,3 +49,9 @@ git checkout master
 git merge upstream/master
 git push origin master
 ```
+##取消提交
+```
+git reset --hard <old-commit-id>
+//强制服务器和本地同步
+git push -f <remote-name> <branch-name>
+```
