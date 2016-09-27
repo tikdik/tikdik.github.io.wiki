@@ -7,9 +7,11 @@ git remote -v
 //删除remote仓库
 git remote rm orign
 ```
-##创建分支
+##分支管理
 ```
-git checkout -b master origin/master
+git checkout -b master origin/master;//创建本地分支master，这里master基于远程orgin的master分支
+git push origin test; //创建远程分支test
+git push origin --delete test; //删除远程test分支
 ```
 ##代码合并
 一种是merge合并方式，一种是patch方式
