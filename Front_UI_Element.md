@@ -20,3 +20,6 @@
 
 ##switch
 [switch](https://github.com/nostalgiaz/bootstrap-switch)
+
+##spinner
+[spin](http://spin.js.org/)
