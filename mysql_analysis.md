@@ -1,3 +1,11 @@
+###插入
+ - 存在不插入
+ - 插入其他表的内容
+```
+INSERT INTO channel(cid, name, des, valid) (select 'test_no_repeat', 'test_no_repeat', 'test_no_repeat', 1 from dual where not exists (select * from channel where channel.cid = 'test_no_repeat'))
+
+INSERT INTO `project_upgrade`(project_id, package_id, publish) (select `project`.id, `version`.id, 1 from `channel`,`project`,`version` where `channel`.cid = 'test_no_repeat' and `channel`.id = `project`.chan_id and `version`.vcode = 400000001)
+```
 ###获取表的总数
 ```
 select count(*) from device;
