@@ -1,3 +1,13 @@
+##压缩
+```
+EXAMPLES
+     Create archive.tar from files foo and bar.
+           tar -cf archive.tar foo bar
+     List all files in archive.tar verbosely.
+           tar -tvf archive.tar
+     Extract all files from archive.tar.
+           tar -xf archive.tar -C my_dir
+```
 ##服务器端口
  - 端口打开检测 $:nc -vz 127.0.0.1 22
  - 查看已经连接的服务端口 $:netstat -a
