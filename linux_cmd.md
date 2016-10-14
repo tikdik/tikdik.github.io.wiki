@@ -31,3 +31,18 @@ EXAMPLES
 $:sudo visudo
 username ALL=(ALL) NOPASSWD: ALL
 ```
+
+##一段自动部署脚本
+```
+rm /tmp/ziwa_server.tar;
+tar -cf /tmp/ziwa_server.tar *;
+scp /tmp/ziwa_server.tar ubuntu@xxxxxxxx:/home/wwwroot/default/ziwa_server.tar;
+
+ssh ubuntu@xxxxxxxx 'sudo rm /home/wwwroot/default/ziwa_server -rf;
+mkdir /home/wwwroot/default/ziwa_server;
+tar -xf /home/wwwroot/default/ziwa_server.tar -C /home/wwwroot/default/ziwa_server;
+sudo rm /home/wwwroot/default/ci;
+ln -s /home/wwwroot/default/ziwa_server /home/wwwroot/default/ci;
+cd /home/wwwroot/default/ci;
+sudo /home/ubuntu/web/release.sh;'
+```
