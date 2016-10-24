@@ -12,6 +12,7 @@ git remote rm orign
 git checkout -b master origin/master;//创建本地分支master，这里master基于远程orgin的master分支
 git push origin test; //创建远程分支test
 git push origin --delete test; //删除远程test分支
+git branch -D master; //删除本地分支
 ```
 ##代码合并
 一种是merge合并方式，一种是patch方式
