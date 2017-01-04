@@ -1,6 +1,6 @@
 ##ssh方式操作代码
 ###认证
-将.ssh/id_rsa.pub添加到仓库->Settings->Deploy keys中
+将.ssh/id_rsa.pub添加到用户->Settings->Deploy keys中
 ```
 #:vim .ssh/config
 添加如下内容
