@@ -1,3 +1,11 @@
+## 进程管理
+### 通过名称kill
+```
+kill $(pgrep irssi)
+killall -v irssi
+pkill irssi
+kill `ps -ef | grep irssi | grep -v grep | awk ‘{print $2}’`
+```
 ##压缩
 ```
 EXAMPLES
